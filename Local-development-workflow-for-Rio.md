@@ -25,3 +25,18 @@ This is the primary method of interacting with Rio. You can develop on the contr
 ## Notes
 
 Run go generate before any change that affects controllers or the stack
+
+## Tests
+
+#### Unit
+
+* `go test ./...`
+
+#### Validation
+
+* Setup virtualenv and enter it
+* `pip install -r requirements.txt`
+* `pip install tox`
+* `cd tests`
+* Run suite with `tox`
+* Run single tests with `tox -- -x validation/test_export.py` or `pytest -k test_service_export_image`
