@@ -19,7 +19,7 @@ This is the primary method of interacting with Rio. You can develop on the contr
 
 1. Fork and clone rio
 2. `go build -i -o bin/rio cli/main.go`
-3. ./bin/rio help
+3. `./bin/rio help`
 
 
 ## Notes
