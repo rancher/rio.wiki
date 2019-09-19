@@ -31,10 +31,6 @@ When deploying the cluster locally, there are some additional settings required 
 2. Start controller with env var `IP_ADDRESSES=127.0.0.1`, or use CLI flag `--ip-address 127.0.0.1`
 3. Now `rio info` should show `Cluster Domain IPs: 127.0.0.1`
 
-## Notes
-
-Run go generate before any change that affects controllers or the stack
-
 ## Tests
 
 #### Unit
