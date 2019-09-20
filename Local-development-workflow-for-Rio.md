@@ -8,7 +8,8 @@ The majority of the code and functionality runs in the rio controller. When you 
 
 1. Fork and clone rio
 2. Setup a kubernetes cluster, preferably with [k3s](https://github.com/rancher/k3s)/[k3d](https://github.com/rancher/k3d)
-3. `go build -i main.go` with environment variables KUBECONFIG and CATTLE_DEV_MODE=30
+3. run `kubectl apply -f scripts/rbac.yaml` to create rbac bindings for linkerd-install job
+4. `go build -i main.go` with environment variables KUBECONFIG and CATTLE_DEV_MODE=30
 
 This will install everything and run your controller. Now you can follow the quick start guide in the main readme to run an app. 
 
