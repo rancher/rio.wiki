@@ -9,9 +9,9 @@ The majority of the code and functionality runs in the rio controller. When you 
 1. Fork and clone rio
 2. Setup a kubernetes cluster, preferably with [k3s](https://github.com/rancher/k3s)/[k3d](https://github.com/rancher/k3d)
 3. run `kubectl apply -f scripts/rbac.yaml` to create rbac bindings for linkerd-install job
-4. `go build -i main.go` with environment variables KUBECONFIG and CATTLE_DEV_MODE=30
+4. `go run main.go` with environment variables KUBECONFIG and CATTLE_DEV_MODE=30. Or you can do a build: `./scripts/build && cp bin/rio-controller /usr/local/bin/ && rio-controller`.
 
-This will install everything and run your controller. Now you can follow the quick start guide in the main readme to run an app. 
+This will install everything and run your controller. Now you can follow the quick start guide in the main readme to run an app. You can easily write a script ([a](https://gist.github.com/daxmc99/c31167cd1de736bc5a48db56f8377f15), [b](https://gist.github.com/cbron/8513057ecb25c24c20cb28b3dadba854)) to help automate this. 
 
 
 #### Rio CLI
