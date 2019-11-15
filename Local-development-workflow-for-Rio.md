@@ -31,20 +31,5 @@ When deploying the cluster locally, there are some additional settings required 
 
 1. Start k3d using port forwarding: `k3d create -n rio --image rancher/k3s:v0.8.1 --publish 80:80 --publish 443:443`
     * At the moment there is an issue where the worker doesn't also start with those ports so just do a single node cluster. 
-2. Start controller with flag `--ip_address=127.0.0.1`
+2. Start controller with flag `--ip-address=127.0.0.1`
 3. Now `rio info` should show `Cluster Domain IPs: 127.0.0.1`
-
-## Tests
-
-#### Unit
-
-* `go test ./...`
-
-#### Validation
-
-* Setup virtualenv and enter it
-* `pip install -r requirements.txt`
-* `pip install tox`
-* `cd tests`
-* Run suite with `tox`
-* Run single tests with `tox -- -x validation/test_export.py` or `pytest -k test_service_export_image`
