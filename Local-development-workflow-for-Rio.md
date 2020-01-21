@@ -29,7 +29,6 @@ This is the primary method of interacting with Rio. You can develop on the contr
 
 When deploying the cluster locally, there are some additional settings required to get access to services
 
-1. Start k3d using port forwarding: `k3d create -n rio --image rancher/k3s:v0.8.1 --publish 80:80 --publish 443:443`
-    * At the moment there is an issue where the worker doesn't also start with those ports so just do a single node cluster. 
+1. Start k3d using port forwarding: `k3d create -n rio --image rancher/k3s:v1.0.1 --api-port 6550 --publish 80:80 --publish 443:443 --publish 9443:9443 --publish 9080:9080 --workers 1`
 2. Start controller with flag `--ip-address=127.0.0.1`
 3. Now `rio info` should show `Cluster Domain IPs: 127.0.0.1`
