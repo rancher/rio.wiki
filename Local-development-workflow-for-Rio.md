@@ -32,3 +32,4 @@ When deploying the cluster locally, there are some additional settings required 
 1. Start k3d using port forwarding: `k3d create -n rio --image rancher/k3s:v1.0.1 --api-port 6550 --publish 80:80 --publish 443:443 --publish 9443:9443 --publish 9080:9080 --workers 1`
 2. Start controller with flag `--ip-address=127.0.0.1`
 3. Now `rio info` should show `Cluster Domain IPs: 127.0.0.1`
+4. On MacOS (possibly others) you will need to delete the traefik service to free up port 80, `kubectl delete svc -n kube-system traefik`
